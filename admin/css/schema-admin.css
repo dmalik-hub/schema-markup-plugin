@@ -1,0 +1,215 @@
+/* Schema Markup Plugin — Admin Styles */
+
+.schema-markup-wrap {
+	margin-top: 10px;
+}
+
+.schema-list {
+	margin-bottom: 12px;
+}
+
+.schema-no-items {
+	color: #777;
+	font-style: italic;
+	margin: 0 0 10px;
+}
+
+/* Individual schema row */
+.schema-row {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+	margin-bottom: 10px;
+	overflow: hidden;
+}
+
+.schema-row-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: #f6f7f7;
+	border-bottom: 1px solid #c3c4c7;
+	padding: 8px 12px;
+	cursor: pointer;
+	user-select: none;
+}
+
+.schema-row-header:hover {
+	background: #eff0f1;
+}
+
+.schema-row-title {
+	font-size: 13px;
+	color: #1d2327;
+}
+
+.schema-type-label {
+	color: #2271b1;
+	font-weight: 600;
+}
+
+.schema-row-controls {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.schema-enabled-label {
+	font-size: 13px;
+	color: #3c434a;
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	cursor: pointer;
+}
+
+.schema-remove-btn {
+	color: #d63638 !important;
+	text-decoration: none !important;
+}
+
+.schema-remove-btn:hover {
+	color: #b32d2e !important;
+}
+
+.schema-row-body {
+	padding: 12px;
+}
+
+/* Form fields inside a row */
+.schema-field-row {
+	margin-bottom: 12px;
+}
+
+.schema-field-row > label,
+.schema-field-row > strong {
+	display: block;
+	font-weight: 600;
+	font-size: 12px;
+	text-transform: uppercase;
+	color: #50575e;
+	margin-bottom: 4px;
+	letter-spacing: 0.03em;
+}
+
+.schema-json-textarea {
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+	resize: vertical;
+}
+
+.schema-json-textarea.schema-json-error-state {
+	border-color: #d63638 !important;
+	box-shadow: 0 0 0 1px #d63638;
+}
+
+.schema-json-toggle-row {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+/* Structured form fields */
+.schema-structured-form {
+	background: #f9f9f9;
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 10px 12px;
+	margin-bottom: 12px;
+}
+
+.schema-structured-form .sf-field {
+	margin-bottom: 10px;
+}
+
+.schema-structured-form .sf-field:last-child {
+	margin-bottom: 0;
+}
+
+.schema-structured-form label {
+	display: block;
+	font-size: 12px;
+	font-weight: 600;
+	color: #50575e;
+	margin-bottom: 3px;
+}
+
+.schema-structured-form input[type="text"],
+.schema-structured-form input[type="url"],
+.schema-structured-form input[type="number"],
+.schema-structured-form input[type="date"],
+.schema-structured-form textarea,
+.schema-structured-form select {
+	width: 100%;
+	max-width: 100%;
+	box-sizing: border-box;
+}
+
+/* Repeatable items (FAQ pairs, Breadcrumb items) */
+.schema-repeatable-list {
+	margin-bottom: 8px;
+}
+
+.schema-repeatable-item {
+	display: flex;
+	gap: 6px;
+	align-items: flex-start;
+	background: #fff;
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 8px;
+	margin-bottom: 6px;
+}
+
+.schema-repeatable-item .sf-item-fields {
+	flex: 1;
+}
+
+.schema-repeatable-item .sf-item-fields input,
+.schema-repeatable-item .sf-item-fields textarea {
+	width: 100%;
+	box-sizing: border-box;
+	margin-bottom: 4px;
+}
+
+.schema-repeatable-item .sf-item-fields input:last-child,
+.schema-repeatable-item .sf-item-fields textarea:last-child {
+	margin-bottom: 0;
+}
+
+.schema-repeatable-remove {
+	color: #d63638;
+	background: none;
+	border: none;
+	cursor: pointer;
+	font-size: 18px;
+	line-height: 1;
+	padding: 2px 4px;
+	flex-shrink: 0;
+}
+
+.schema-repeatable-remove:hover {
+	color: #b32d2e;
+}
+
+.schema-add-repeatable-btn {
+	font-size: 12px;
+}
+
+/* Settings page */
+#schema-markup-settings-form .schema-markup-wrap {
+	max-width: 900px;
+}
+
+#schema-markup-settings-form .submit {
+	margin-top: 10px;
+}
+
+/* Collapsed state */
+.schema-row.is-collapsed .schema-row-body {
+	display: none;
+}
+
+.schema-row.is-collapsed .schema-row-header {
+	border-bottom: none;
+}
